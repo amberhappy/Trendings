@@ -1,0 +1,1640 @@
+[
+  {
+    "owner": "0x0funky",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/0x0funky.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/148287731?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/148287731?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/0x0funky",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "25",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/148287731?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/148287731?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/148287731?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/148287731?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/148287731?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/148287731?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 21062,
+        "final_url": "https://avatars.githubusercontent.com/u/148287731?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "0x0funky_d288983c.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "BitterSecurity",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/BitterSecurity.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/211282590?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/211282590?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/BitterSecurity",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "27",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/211282590?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/211282590?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/211282590?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/211282590?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/211282590?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/211282590?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 16089,
+        "final_url": "https://avatars.githubusercontent.com/u/211282590?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "BitterSecurity_766291e3.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "Gamer92000",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/Gamer92000.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/42619277?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/42619277?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/Gamer92000",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "26",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/42619277?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/42619277?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/42619277?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/42619277?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/42619277?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/42619277?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 22349,
+        "final_url": "https://avatars.githubusercontent.com/u/42619277?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "Gamer92000_9d0ad9ae.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "HKUDS",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/HKUDS.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/118165258?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/118165258?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/HKUDS",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "24",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/118165258?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/118165258?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/118165258?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/118165258?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 25782,
+        "final_url": "https://avatars.githubusercontent.com/u/118165258?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "HKUDS_f8a87727.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "HeyPuter",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/HeyPuter.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /HeyPuter.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /HeyPuter.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/HeyPuter",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "22",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/103972607?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/103972607?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/103972607?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/103972607?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/103972607?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/103972607?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 55664,
+        "final_url": "https://avatars.githubusercontent.com/u/103972607?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "HeyPuter_bcf7aca1.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "Leonxlnx",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/Leonxlnx.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/219127460?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/219127460?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/Leonxlnx",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "23",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/219127460?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/219127460?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/219127460?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/219127460?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/219127460?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/219127460?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 21245,
+        "final_url": "https://avatars.githubusercontent.com/u/219127460?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "Leonxlnx_b63f88d2.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "NVIDIA",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/NVIDIA.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/1728152?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/1728152?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/NVIDIA",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/NVIDIA (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/NVIDIA (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/NVIDIA",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NVIDIA (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NVIDIA (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      }
+    ],
+    "result": "unavailable",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "NousResearch",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/NousResearch.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NousResearch.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NousResearch.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/NousResearch",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/NousResearch (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/NousResearch (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/NousResearch",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NousResearch (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /NousResearch (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      }
+    ],
+    "result": "unavailable",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "Panniantong",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/Panniantong.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/73925474?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/73925474?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/Panniantong",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "21",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/73925474?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/73925474?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/73925474?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/73925474?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/73925474?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/73925474?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 27787,
+        "final_url": "https://avatars.githubusercontent.com/u/73925474?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "Panniantong_e4a3ae82.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "Thysrael",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/Thysrael.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/72613958?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/72613958?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/Thysrael",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "20",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/72613958?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/72613958?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/72613958?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/72613958?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/72613958?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/72613958?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 49447,
+        "final_url": "https://avatars.githubusercontent.com/u/72613958?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "Thysrael_3390c326.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "anthropics",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/anthropics.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/76263028?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/76263028?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/anthropics",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/anthropics (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/anthropics (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/anthropics",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "image_selector": "meta[property=\"og:image\"]",
+        "image_url_found": true,
+        "image_url": "https://avatars.githubusercontent.com/u/76263028?s=280&v=4"
+      },
+      {
+        "stage": "profile_image",
+        "url": "https://avatars.githubusercontent.com/u/76263028?s=280&v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/76263028?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/76263028?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "profile_image_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/76263028?s=280&v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/76263028?s=280&v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 7463,
+        "final_url": "https://avatars.githubusercontent.com/u/76263028?s=280&v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "anthropics_c8462f64.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "fastrepl",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/fastrepl.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/142983232?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/142983232?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/fastrepl",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/fastrepl (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/fastrepl (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/fastrepl",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "image_selector": "meta[property=\"og:image\"]",
+        "image_url_found": true,
+        "image_url": "https://avatars.githubusercontent.com/u/142983232?s=280&v=4"
+      },
+      {
+        "stage": "profile_image",
+        "url": "https://avatars.githubusercontent.com/u/142983232?s=280&v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/142983232?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/142983232?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "profile_image_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/142983232?s=280&v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/142983232?s=280&v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 9283,
+        "final_url": "https://avatars.githubusercontent.com/u/142983232?s=280&v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "fastrepl_efd1001f.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "google",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/google.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /google.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /google.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/google",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/google (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/google (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/google",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /google (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /google (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      }
+    ],
+    "result": "unavailable",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "hacksider",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/hacksider.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /hacksider.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /hacksider.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/hacksider",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/hacksider (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/hacksider (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/hacksider",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "image_selector": "img.avatar-user",
+        "image_url_found": true,
+        "image_url": "https://avatars.githubusercontent.com/u/1267200?s=64&v=4"
+      },
+      {
+        "stage": "profile_image",
+        "url": "https://avatars.githubusercontent.com/u/1267200?s=64&v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/1267200?s=64&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/1267200?s=64&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "profile_image_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/1267200?s=64&v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/1267200?s=64&v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1875,
+        "final_url": "https://avatars.githubusercontent.com/u/1267200?s=64&v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "hacksider_16e52823.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "infiniflow",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/infiniflow.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/69962740?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/69962740?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/infiniflow",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "18",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/69962740?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/69962740?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/69962740?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/69962740?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/69962740?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/69962740?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 49803,
+        "final_url": "https://avatars.githubusercontent.com/u/69962740?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "infiniflow_a9e8dd86.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "kalil0321",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/kalil0321.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/92564081?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/92564081?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/kalil0321",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "19",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/92564081?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/92564081?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/92564081?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/92564081?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/92564081?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/92564081?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 34083,
+        "final_url": "https://avatars.githubusercontent.com/u/92564081?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "kalil0321_f353ccb2.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "mattpocock",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/mattpocock.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/28293365?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/28293365?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/mattpocock",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "59",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/28293365?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/28293365?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/28293365?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/28293365?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/28293365?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/28293365?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 104685,
+        "final_url": "https://avatars.githubusercontent.com/u/28293365?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "mattpocock_3365113d.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "mlflow",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/mlflow.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /mlflow.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /mlflow.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/mlflow",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "58",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/39938107?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/39938107?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/39938107?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/39938107?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/39938107?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/39938107?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 19947,
+        "final_url": "https://avatars.githubusercontent.com/u/39938107?v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "mlflow_cb9ee5c8.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "nextlevelbuilder",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/nextlevelbuilder.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /nextlevelbuilder.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /nextlevelbuilder.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/nextlevelbuilder",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/nextlevelbuilder (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/nextlevelbuilder (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/nextlevelbuilder",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "image_selector": "meta[property=\"og:image\"]",
+        "image_url_found": true,
+        "image_url": "https://avatars.githubusercontent.com/u/246974152?s=280&v=4"
+      },
+      {
+        "stage": "profile_image",
+        "url": "https://avatars.githubusercontent.com/u/246974152?s=280&v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/246974152?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/246974152?s=280&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "profile_image_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/246974152?s=280&v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://avatars.githubusercontent.com/u/246974152?s=280&v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 92848,
+        "final_url": "https://avatars.githubusercontent.com/u/246974152?s=280&v=4",
+        "image_format": ".png",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "nextlevelbuilder_67a507be.png"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "opendatalab",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/opendatalab.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /opendatalab.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /opendatalab.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/opendatalab",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "57",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/97503431?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/97503431?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/97503431?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/97503431?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/97503431?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/97503431?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 12743,
+        "final_url": "https://avatars.githubusercontent.com/u/97503431?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "opendatalab_da32d7ee.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "pbakaus",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/pbakaus.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /pbakaus.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /pbakaus.png?size=256 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/pbakaus",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/pbakaus (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/pbakaus (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/pbakaus",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /pbakaus (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /pbakaus (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      }
+    ],
+    "result": "unavailable",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "sergebulaev",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/sergebulaev.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/241980?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/241980?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/sergebulaev",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "56",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/241980?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/241980?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/241980?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/241980?v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/241980?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/241980?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 25748,
+        "final_url": "https://avatars.githubusercontent.com/u/241980?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "sergebulaev_00eb7e50.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "shinyobjectz",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/shinyobjectz.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/198368214?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/198368214?s=256&v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/shinyobjectz",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/shinyobjectz (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /users/shinyobjectz (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "github_profile_html",
+        "url": "https://github.com/shinyobjectz",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "image_selector": "img.avatar-user",
+        "image_url_found": true,
+        "image_url": "https://avatars.githubusercontent.com/u/198368214?s=64&v=4"
+      },
+      {
+        "stage": "profile_image",
+        "url": "https://avatars.githubusercontent.com/u/198368214?s=64&v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/198368214?s=64&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/198368214?s=64&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "profile_image_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/198368214?s=64&v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/198368214?s=64&v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1804,
+        "final_url": "https://avatars.githubusercontent.com/u/198368214?s=64&v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "shinyobjectz_40a28aaa.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  },
+  {
+    "owner": "thisnick",
+    "attempts": [
+      {
+        "stage": "github_avatar_redirect",
+        "url": "https://github.com/thisnick.png?size=256",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/11659178?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/11659178?s=256&v=4 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'avatars.githubusercontent.com'. (_ssl.c:1129)\")))"
+      },
+      {
+        "stage": "github_user_api",
+        "url": "https://api.github.com/users/thisnick",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "http_status": 200,
+        "rate_limit_remaining": "55",
+        "avatar_url_found": true,
+        "avatar_url": "https://avatars.githubusercontent.com/u/11659178?v=4"
+      },
+      {
+        "stage": "api_avatar_url",
+        "url": "https://avatars.githubusercontent.com/u/11659178?v=4",
+        "proxy_mode": "direct_or_clash_tun",
+        "request_attempts": 1,
+        "retry_errors": [
+          {
+            "type": "SSLError",
+            "message": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/11659178?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+          }
+        ],
+        "result": "request_error",
+        "error": "HTTPSConnectionPool(host='avatars.githubusercontent.com', port=443): Max retries exceeded with url: /u/11659178?v=4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+      },
+      {
+        "stage": "api_avatar_url_pinned_ip_fallback",
+        "url": "https://avatars.githubusercontent.com/u/11659178?v=4",
+        "proxy_mode": "direct_pinned_ip_tls_verified",
+        "pinned_ip_attempts": [
+          {
+            "ip": "185.199.108.133",
+            "tls_verification": true,
+            "proxy_mode": "direct_pinned_ip",
+            "http_status": 200,
+            "content_type": "image/jpeg",
+            "final_url": "https://avatars.githubusercontent.com/u/11659178?v=4"
+          }
+        ],
+        "fallback_ip_used": "185.199.108.133",
+        "fallback_tls_verified": true,
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 25162,
+        "final_url": "https://avatars.githubusercontent.com/u/11659178?v=4",
+        "image_format": ".jpg",
+        "result": "downloaded_with_pinned_ip",
+        "local_file": "thisnick_0b337d0d.jpg"
+      }
+    ],
+    "result": "downloaded",
+    "proxy_mode": "direct_or_clash_tun"
+  }
+]
